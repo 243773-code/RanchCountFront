@@ -1,0 +1,1 @@
+-keep class com.zeba.rancho.feature.operaciones.data.model.** { *; }
